@@ -1,0 +1,58 @@
+{
+  "name": "Musa",
+  "identifier": "io.github.tobiazi.musa.source",
+  "sourceURL": "https://raw.githubusercontent.com/Tobiazi/musa-releases/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/Tobiazi/musa-releases/main/icon.png",
+  "apps": [
+    {
+      "name": "Musa",
+      "bundleIdentifier": "io.github.tobiazi.musa",
+      "developerName": "Tobiazi",
+      "subtitle": "Tidal player that logs every play",
+      "localizedDescription": "A personal Tidal player. Musa logs every play to its own server, so listening stats stay private.",
+      "iconURL": "https://raw.githubusercontent.com/Tobiazi/musa-releases/main/icon.png",
+      "tintColor": "5B2A9E",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.7.3",
+          "buildVersion": "32",
+          "date": "2026-12-03T20:32:48Z",
+          "localizedDescription": "Musa 0.7.3 (build 32)",
+          "downloadURL": "https://raw.githubusercontent.com/Tobiazi/musa-releases/main/ipa/Musa-0.7.3-32.ipa",
+          "size": 2115506,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.7.2",
+          "buildVersion": "29",
+          "date": "2026-12-03T20:06:00Z",
+          "localizedDescription": "Musa 0.7.2 (build 29)",
+          "downloadURL": "https://raw.githubusercontent.com/Tobiazi/musa-releases/main/ipa/Musa-0.7.2-29.ipa",
+          "size": 2116216,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.7.1",
+          "buildVersion": "28",
+          "date": "2026-12-03T18:52:21Z",
+          "localizedDescription": "Musa 0.7.1 (build 28)",
+          "downloadURL": "https://raw.githubusercontent.com/Tobiazi/musa-releases/main/ipa/Musa-0.7.1-28.ipa",
+          "size": 2099546,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "0.7.3",
+      "versionDate": "2026-12-03T20:32:48Z",
+      "versionDescription": "Musa 0.7.3 (build 32)",
+      "downloadURL": "https://raw.githubusercontent.com/Tobiazi/musa-releases/main/ipa/Musa-0.7.3-32.ipa",
+      "size": 2115506
+    }
+  ],
+  "news": []
+}
