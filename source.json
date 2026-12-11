@@ -1,0 +1,60 @@
+{
+  "name": "Musa",
+  "identifier": "io.github.tobiazi.musa.source",
+  "sourceURL": "https://raw.githubusercontent.com/Tobiazi/musa-releases/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/Tobiazi/musa-releases/main/icon.png",
+  "apps": [
+    {
+      "name": "Musa",
+      "bundleIdentifier": "io.github.tobiazi.musa",
+      "developerName": "Tobiazi",
+      "subtitle": "Tidal player that logs every play",
+      "localizedDescription": "A personal Tidal player. Musa logs every play to its own server, so listening stats stay private.",
+      "iconURL": "https://raw.githubusercontent.com/Tobiazi/musa-releases/main/icon.png",
+      "tintColor": "5B2A9E",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Musa sends your plays to your musa-stats server on the home network and reads your stats from it."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.13.12",
+          "buildVersion": "67",
+          "date": "2026-12-11T22:39:29Z",
+          "localizedDescription": "Musa 0.13.12 (build 67)",
+          "downloadURL": "https://raw.githubusercontent.com/Tobiazi/musa-releases/main/ipa/Musa-0.13.12-67.ipa",
+          "size": 3199142,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.13.11",
+          "buildVersion": "66",
+          "date": "2026-12-10T14:40:03Z",
+          "localizedDescription": "Musa 0.13.11 (build 66)",
+          "downloadURL": "https://raw.githubusercontent.com/Tobiazi/musa-releases/main/ipa/Musa-0.13.11-66.ipa",
+          "size": 3097065,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.13.10",
+          "buildVersion": "65",
+          "date": "2026-12-09T08:29:49Z",
+          "localizedDescription": "Musa 0.13.10 (build 65)",
+          "downloadURL": "https://raw.githubusercontent.com/Tobiazi/musa-releases/main/ipa/Musa-0.13.10-65.ipa",
+          "size": 3098123,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "0.13.12",
+      "versionDate": "2026-12-11T22:39:29Z",
+      "versionDescription": "Musa 0.13.12 (build 67)",
+      "downloadURL": "https://raw.githubusercontent.com/Tobiazi/musa-releases/main/ipa/Musa-0.13.12-67.ipa",
+      "size": 3199142
+    }
+  ],
+  "news": []
+}
